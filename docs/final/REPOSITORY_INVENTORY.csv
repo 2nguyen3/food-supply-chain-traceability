@@ -1,0 +1,308 @@
+path,classification,evidence_or_reason,action
+.env.example,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+.env.hosting.example,UPDATE,Cập nhật thông tin theo code hoặc bổ sung tài liệu gateway; không đổi env thật,đã sửa tại chỗ
+.env.sepolia.example,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+.gitattributes,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+.gitignore,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+.nvmrc,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+.python-version,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+README.md,UPDATE,Cập nhật thông tin theo code hoặc bổ sung tài liệu gateway; không đổi env thật,đã sửa tại chỗ
+backend/.dockerignore,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+backend/Dockerfile,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+backend/alembic.ini,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+backend/alembic/README,KEEP,Migration/schema history đã có; bảo toàn revision và thứ tự,giữ nguyên
+backend/alembic/env.py,KEEP,Migration/schema history đã có; bảo toàn revision và thứ tự,giữ nguyên
+backend/alembic/script.py.mako,KEEP,Migration/schema history đã có; bảo toàn revision và thứ tự,giữ nguyên
+backend/alembic/versions/0001_baseline.py,KEEP,Migration/schema history đã có; bảo toàn revision và thứ tự,giữ nguyên
+backend/alembic/versions/0002_core_tables.py,KEEP,Migration/schema history đã có; bảo toàn revision và thứ tự,giữ nguyên
+backend/alembic/versions/0003_recall_reason_doc_type.py,KEEP,Migration/schema history đã có; bảo toàn revision và thứ tự,giữ nguyên
+backend/app/__init__.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/api/__init__.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/api/auth.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/api/deps.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/api/documents.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/core/__init__.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/core/config.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/core/crypto.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/core/errors.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/db/__init__.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/db/base.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/db/models.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/db/session.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/main.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/schemas/__init__.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/schemas/auth.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/schemas/documents.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/services/__init__.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/services/abi/FoodTraceability.json,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/services/auth_service.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/services/chain.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/services/document_service.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/services/ipfs.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/services/metadata.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/services/session_service.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/app/services/upload_rules.py,KEEP,"Module API/service/schema/model/config được app, dependency injection, Alembic hoặc tests sử dụng",giữ nguyên
+backend/requirements.lock,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+backend/scripts/sample_data/COCOMARK_BaoCaoSuCo_IoT_NFT1_20261128.pdf,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/scripts/sample_data/COCOMARK_LyDoThuHoi_NFT1_Incident1_20261128.pdf,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/scripts/sample_data/certificate.pdf,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/scripts/sample_data/incident-report.pdf,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/scripts/sample_data/invoice-COCONUT-SEPOLIA-A01.pdf,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/scripts/sample_data/invoice-COCONUT-SEPOLIA-A02.pdf,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/scripts/sample_data/invoice-mau-chinh-sua.docx,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/scripts/sample_data/recall-reason.pdf,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/scripts/seed_local.py,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+backend/scripts/start_hosted.py,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+backend/tests/.gitkeep,REMOVE,Thư mục đã có nội dung; .gitkeep rỗng không còn cần,đã sửa tại chỗ
+backend/tests/conftest.py,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/tests/e2e_local.py,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/tests/helpers.py,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/tests/test_auth.py,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/tests/test_chain_receipts.py,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/tests/test_crypto.py,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/tests/test_documents.py,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/tests/test_file_integrity_unit.py,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/tests/test_health.py,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/tests/test_hosted_startup.py,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+backend/tests/test_private_documents_unit.py,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+contracts/.gitignore,KEEP,Contract/toolchain/script/test hoặc cấu hình package; giữ khi có đường CLI/test/deploy,giữ nguyên
+contracts/.npmignore,KEEP,Contract/toolchain/script/test hoặc cấu hình package; giữ khi có đường CLI/test/deploy,giữ nguyên
+contracts/abi/FoodTraceability.json,KEEP,Contract/toolchain/script/test hoặc cấu hình package; giữ khi có đường CLI/test/deploy,giữ nguyên
+contracts/contracts/FoodTraceability.sol,KEEP,Contract/toolchain/script/test hoặc cấu hình package; giữ khi có đường CLI/test/deploy,giữ nguyên
+contracts/contracts/mocks/MaliciousReceiver.sol,KEEP,Contract/toolchain/script/test hoặc cấu hình package; giữ khi có đường CLI/test/deploy,giữ nguyên
+contracts/hardhat.config.ts,REVIEW,Giữ nguyên toolchain đang build/test; chưa đủ căn cứ bỏ forge-std hoặc network hardhatOp chỉ vì thiếu import ứng dụng,giữ nguyên
+contracts/ignition/deployments/chain-11155111/artifacts/FoodTraceabilityModule#FoodTraceability.json,KEEP,"Deployment evidence Sepolia và manifest, bảo toàn byte",giữ nguyên
+contracts/ignition/deployments/chain-11155111/build-info/solc-0_8_28-98dc825e29bb2a58cefd0222595a7f91c0db348e.json,KEEP,"Deployment evidence Sepolia và manifest, bảo toàn byte",giữ nguyên
+contracts/ignition/deployments/chain-11155111/deployed_addresses.json,KEEP,"Deployment evidence Sepolia và manifest, bảo toàn byte",giữ nguyên
+contracts/ignition/deployments/chain-11155111/journal.jsonl,KEEP,"Deployment evidence Sepolia và manifest, bảo toàn byte",giữ nguyên
+contracts/ignition/modules/FoodTraceability.ts,KEEP,Contract/toolchain/script/test hoặc cấu hình package; giữ khi có đường CLI/test/deploy,giữ nguyên
+contracts/package-lock.json,REVIEW,Giữ nguyên toolchain đang build/test; chưa đủ căn cứ bỏ forge-std hoặc network hardhatOp chỉ vì thiếu import ứng dụng,giữ nguyên
+contracts/package.json,REVIEW,Giữ nguyên toolchain đang build/test; chưa đủ căn cứ bỏ forge-std hoặc network hardhatOp chỉ vì thiếu import ứng dụng,giữ nguyên
+contracts/scripts/export-abi.ts,KEEP,Contract/toolchain/script/test hoặc cấu hình package; giữ khi có đường CLI/test/deploy,giữ nguyên
+contracts/scripts/sepolia.mjs,KEEP,Contract/toolchain/script/test hoặc cấu hình package; giữ khi có đường CLI/test/deploy,giữ nguyên
+contracts/scripts/sepolia.test.mjs,KEEP,Contract/toolchain/script/test hoặc cấu hình package; giữ khi có đường CLI/test/deploy,giữ nguyên
+contracts/scripts/smoke.ts,KEEP,Contract/toolchain/script/test hoặc cấu hình package; giữ khi có đường CLI/test/deploy,giữ nguyên
+contracts/test/FoodTraceability.deploy.ts,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+contracts/test/FoodTraceability.lifecycle.ts,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+contracts/test/FoodTraceability.transfer.ts,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+contracts/test/FoodTraceability.ts,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+contracts/tsconfig.json,KEEP,Contract/toolchain/script/test hoặc cấu hình package; giữ khi có đường CLI/test/deploy,giữ nguyên
+db/init.sh,KEEP,Cấu hình DB/deployment đang tham chiếu; không thay đổi cloud/data,giữ nguyên
+docker-compose.yml,KEEP,Cấu hình DB/deployment đang tham chiếu; không thay đổi cloud/data,giữ nguyên
+docs/Code_Spec.docx,KEEP,Tài liệu kế hoạch/thiết kế/sơ đồ còn dùng để viết báo cáo; giữ bản gốc,giữ nguyên
+docs/KeHoach.docx,KEEP,Tài liệu kế hoạch/thiết kế/sơ đồ còn dùng để viết báo cáo; giữ bản gốc,giữ nguyên
+docs/deployments/STEP08-PROGRESS.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/deployments/sepolia.json,KEEP,"Deployment evidence Sepolia và manifest, bảo toàn byte",giữ nguyên
+docs/diagrams/01-architecture.drawio,KEEP,Tài liệu kế hoạch/thiết kế/sơ đồ còn dùng để viết báo cáo; giữ bản gốc,giữ nguyên
+docs/diagrams/02-nghiep-vu.drawio,KEEP,Tài liệu kế hoạch/thiết kế/sơ đồ còn dùng để viết báo cáo; giữ bản gốc,giữ nguyên
+docs/diagrams/03-sequence.drawio,KEEP,Tài liệu kế hoạch/thiết kế/sơ đồ còn dùng để viết báo cáo; giữ bản gốc,giữ nguyên
+docs/diagrams/04-data-model.drawio,KEEP,Tài liệu kế hoạch/thiết kế/sơ đồ còn dùng để viết báo cáo; giữ bản gốc,giữ nguyên
+docs/diagrams/05-wireframes.drawio,KEEP,Tài liệu kế hoạch/thiết kế/sơ đồ còn dùng để viết báo cáo; giữ bản gốc,giữ nguyên
+docs/diagrams/README.md,KEEP,Tài liệu kế hoạch/thiết kế/sơ đồ còn dùng để viết báo cáo; giữ bản gốc,giữ nguyên
+docs/diagrams/_src/build.py,KEEP,"Nguồn sinh sơ đồ; build.py exec build1.py/build2.py và dùng dfw.py, giữ chuỗi CLI gián tiếp",giữ nguyên
+docs/diagrams/_src/build1.py,KEEP,"Nguồn sinh sơ đồ; build.py exec build1.py/build2.py và dùng dfw.py, giữ chuỗi CLI gián tiếp",giữ nguyên
+docs/diagrams/_src/build2.py,KEEP,"Nguồn sinh sơ đồ; build.py exec build1.py/build2.py và dùng dfw.py, giữ chuỗi CLI gián tiếp",giữ nguyên
+docs/diagrams/_src/dfw.py,KEEP,"Nguồn sinh sơ đồ; build.py exec build1.py/build2.py và dùng dfw.py, giữ chuỗi CLI gián tiếp",giữ nguyên
+docs/environment.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/frontend/architecture.md,UPDATE,Cập nhật thông tin theo code hoặc bổ sung tài liệu gateway; không đổi env thật,đã sửa tại chỗ
+docs/frontend/design-system.md,KEEP,Tài liệu kế hoạch/thiết kế/sơ đồ còn dùng để viết báo cáo; giữ bản gốc,giữ nguyên
+docs/frontend/ownership.md,UPDATE,Cập nhật thông tin theo code hoặc bổ sung tài liệu gateway; không đổi env thật,đã sửa tại chỗ
+docs/frontend/routes.md,UPDATE,Cập nhật thông tin theo code hoặc bổ sung tài liệu gateway; không đổi env thật,đã sửa tại chỗ
+docs/implementation/COCOMARK_Codex_Foundation_Main_Prompt.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/notes/api-spec.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/notes/contract-spec.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/notes/db-schema.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/notes/incident-trace-validation.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/notes/requirements.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/notes/sepolia-deployment.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/notes/test-cases.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/plan/CODE.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/plan/COMPLETION-AUDIT.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/plan/ROLE-ADMIN.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/plan/ROLE-LOGISTICS.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/plan/ROLE-RETAILER.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/plan/TESTCASE.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên; thêm nhãn và link docs/final",đã sửa tại chỗ
+docs/reference/figma-make/COCOMARK_Guidelines.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên",giữ nguyên
+docs/reference/figma-make/COCOMARK_UI_UX_Spec.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên",giữ nguyên
+docs/reference/figma-make/Kế hoạch.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên",giữ nguyên
+docs/reference/figma-make/Primary.svg,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên",giữ nguyên
+docs/reference/figma-make/README.md,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên",giữ nguyên
+docs/reference/figma-make/package.json,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên",giữ nguyên
+docs/reference/figma-make/src/App.tsx,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên",giữ nguyên
+docs/reference/figma-make/src/components/domain/basic.tsx,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên",giữ nguyên
+docs/reference/figma-make/src/components/domain/data.tsx,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên",giữ nguyên
+docs/reference/figma-make/src/components/layout/layout.tsx,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên",giữ nguyên
+docs/reference/figma-make/src/components/ui/Icon.tsx,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên",giữ nguyên
+docs/reference/figma-make/src/components/ui/index.tsx,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên",giữ nguyên
+docs/reference/figma-make/src/index.css,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên",giữ nguyên
+docs/reference/figma-make/src/pages/public/index.tsx,ARCHIVE,"Lưu lịch sử/tài liệu tham chiếu tại chỗ, không sao chép/di chuyển; không phải nguồn hiện trạng ưu tiên",giữ nguyên
+docs/test/Farmer.txt,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+frontend/.env.example,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+frontend/.gitignore,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+frontend/.prettierrc.json,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+frontend/README.md,UPDATE,Cập nhật thông tin theo code hoặc bổ sung tài liệu gateway; không đổi env thật,đã sửa tại chỗ
+frontend/api/rpc.js,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+frontend/eslint.config.js,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+frontend/index.html,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+frontend/package-lock.json,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+frontend/package.json,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+frontend/public/brand/Primary.svg,KEEP,"Asset brand/home được tham chiếu bằng đường dẫn URL trong source, không chỉ import",giữ nguyên
+frontend/public/brand/Reverse.svg,KEEP,"Asset brand/home được tham chiếu bằng đường dẫn URL trong source, không chỉ import",giữ nguyên
+frontend/public/images/home/coconut-cluster.jpg,KEEP,"Asset brand/home được tham chiếu bằng đường dẫn URL trong source, không chỉ import",giữ nguyên
+frontend/public/images/home/coconut-farm.jpg,KEEP,"Asset brand/home được tham chiếu bằng đường dẫn URL trong source, không chỉ import",giữ nguyên
+frontend/public/images/home/coconut-grove-hero.jpg,KEEP,"Asset brand/home được tham chiếu bằng đường dẫn URL trong source, không chỉ import",giữ nguyên
+frontend/src/App.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/app/router.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/app/session.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/components/TxProgressModal.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/components/common/DashboardIcon.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/components/common/index.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/components/tx-progress.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/components/ui/index.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/components/ui/toast.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/config/env.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/contracts/FoodTraceability.json,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/domain/types.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/BatchDetailPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/BatchesPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/FarmsPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/IncidentDetailPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/IncidentsPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/OverviewPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/RolesPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/TemperatureChart.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/format.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/hooks/useAdminChain.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/routes.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/services/adminChain.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/services/relatedBatchClassifier.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/styles/batches.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/styles/farms.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/styles/incidents.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/styles/overview.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/admin/styles/roles.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/auth/ConnectPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/auth/NetworkPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/auth/NoAccessPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/auth/SignPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/auth/routes.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/auth/steps.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/auth/styles/connect.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/auth/styles/network.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/auth/styles/noaccess.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/auth/styles/sign.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/components/BatchThumb.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/components/FarmerOverviewIcon.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/components/PrivateDocumentsPanel.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/hooks/useFarmerSnapshot.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/pages/FarmerBatchDetailPage.tsx,UPDATE,"Đổi type import sang module types, không đổi runtime",đã sửa tại chỗ
+frontend/src/features/farmer/pages/FarmerBatchesPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/pages/FarmerCreatePage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/pages/FarmerOverviewPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/pages/FarmerRecoverPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/pages/FarmerTransfersPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/routes.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/services/farmerChain.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/services/farmerOverviewService.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/services/recoverDocuments.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/styles/farmer-batch-detail.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/styles/farmer-batches.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/styles/farmer-create.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/styles/farmer-overview.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/styles/farmer-recover.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/styles/farmer-transfers.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/farmer/types.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/logistics/BatchDetailPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/logistics/BatchesPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/logistics/IncomingPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/logistics/OutgoingPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/logistics/OverviewPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/logistics/PrivateDocuments.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/logistics/routes.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/logistics/services/logisticsChain.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/components/ExplorerLink.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/components/HomeIcon.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/components/QrScanner.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/components/TemperatureChart.tsx,UPDATE,"Đổi type import sang module types, không đổi runtime",đã sửa tại chỗ
+frontend/src/features/public/components/TraceBatchSummary.tsx,UPDATE,"Đổi type import sang module types, không đổi runtime",đã sửa tại chỗ
+frontend/src/features/public/components/TraceDetailView.tsx,UPDATE,"Đổi type import sang module types, không đổi runtime",đã sửa tại chỗ
+frontend/src/features/public/components/TraceIcon.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/components/TracePanels.tsx,UPDATE,"Đổi type import sang module types, không đổi runtime",đã sửa tại chỗ
+frontend/src/features/public/components/TraceQRCode.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/components/TraceSections.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/components/useQrScanner.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/mocks/traceDetailFixtures.ts,REMOVE,Fixture public cũ không có runtime/test consumer; type đã chuyển sang features/public/types.ts; legacy route chỉ redirect,đã sửa tại chỗ
+frontend/src/features/public/mocks/traceSearchFixtures.ts,REMOVE,Fixture public cũ không có runtime/test consumer; type đã chuyển sang features/public/types.ts; legacy route chỉ redirect,đã sửa tại chỗ
+frontend/src/features/public/pages/HomePage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/pages/TraceBlockchainPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/pages/TraceDemoRedirect.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/pages/TraceSearchPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/routes.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/services/publicChainReader.ts,UPDATE,"Đổi type import sang module types, không đổi runtime",đã sửa tại chỗ
+frontend/src/features/public/styles/home.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/styles/trace-blockchain.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/styles/trace-detail.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/public/styles/trace-search.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/retailer/BatchDetailPage.tsx,UPDATE,"Đổi type import sang module types, không đổi runtime",đã sửa tại chỗ
+frontend/src/features/retailer/BatchesPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/retailer/IncomingPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/retailer/NewIncidentPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/retailer/OverviewPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/retailer/RetailerPrivateDocuments.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/retailer/SalesPage.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/retailer/components.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/retailer/hooks/useRetailerSnapshot.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/retailer/routes.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/retailer/services/retailerChain.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/features/retailer/styles/retailer.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/hooks/useStepFlow.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/layouts/DashboardLayout.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/layouts/PublicLayout.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/lib/hash.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/lib/imageFormat.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/lib/readResponseBytes.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/main.tsx,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/mocks/session.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/services/api.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/services/authApi.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/services/chainConcurrency.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/services/chainLogs.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/services/documentsApi.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/services/http.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/services/roles.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/services/sessionStore.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/services/tx.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/services/wallet.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/styles/global.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/styles/tokens.css,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/src/vite-env.d.ts,KEEP,Có đường đi từ main.tsx qua import/export/type/lazy dynamic import; module runtime hoặc kiểu được dùng,giữ nguyên
+frontend/tests/chain-logs.test.mjs,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+frontend/tests/file-integrity.test.mjs,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+frontend/tests/incident-trace.integration.mjs,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+frontend/tests/private-documents.test.mjs,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+frontend/tests/relatedBatchClassifier.test.mjs,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+frontend/tsconfig.app.json,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+frontend/tsconfig.json,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+frontend/tsconfig.node.json,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+frontend/vercel.json,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+frontend/vite.config.ts,KEEP,"Cấu hình gốc, ignore, runtime pin hoặc tài liệu đầu vào; giữ theo build/deploy/tooling",giữ nguyên
+iot/.env.example,KEEP,Simulator CSV/CLI/config hoặc lock dùng chung; còn phục vụ demo/test,giữ nguyên
+iot/.gitkeep,REMOVE,Thư mục đã có nội dung; .gitkeep rỗng không còn cần,đã sửa tại chỗ
+iot/README.md,KEEP,Simulator CSV/CLI/config hoặc lock dùng chung; còn phục vụ demo/test,giữ nguyên
+iot/readings.csv,KEEP,Simulator CSV/CLI/config hoặc lock dùng chung; còn phục vụ demo/test,giữ nguyên
+iot/requirements.lock,KEEP,Simulator CSV/CLI/config hoặc lock dùng chung; còn phục vụ demo/test,giữ nguyên
+iot/simulate.py,KEEP,Simulator CSV/CLI/config hoặc lock dùng chung; còn phục vụ demo/test,giữ nguyên
+iot/tests/test_simulate.py,KEEP,Kiểm thử/fixture hoặc minh chứng nghiệm thu; không xóa vì không có import runtime,giữ nguyên
+render.yaml,KEEP,Cấu hình DB/deployment đang tham chiếu; không thay đổi cloud/data,giữ nguyên
+docs/final/FINAL_ARCHITECTURE.md,UPDATE,Tài liệu cuối kỳ chính thức/phân loại source hoặc module type tách từ fixture; file mới theo yêu cầu,tạo mới chính thức
+docs/final/FINAL_BUSINESS_FLOWS.md,UPDATE,Tài liệu cuối kỳ chính thức/phân loại source hoặc module type tách từ fixture; file mới theo yêu cầu,tạo mới chính thức
+docs/final/FINAL_CLEANUP_REPORT.md,UPDATE,Tài liệu cuối kỳ chính thức/phân loại source hoặc module type tách từ fixture; file mới theo yêu cầu,tạo mới chính thức
+docs/final/FINAL_DATA_AND_SECURITY.md,UPDATE,Tài liệu cuối kỳ chính thức/phân loại source hoặc module type tách từ fixture; file mới theo yêu cầu,tạo mới chính thức
+docs/final/FINAL_DEPLOYMENT_AND_TESTING.md,UPDATE,Tài liệu cuối kỳ chính thức/phân loại source hoặc module type tách từ fixture; file mới theo yêu cầu,tạo mới chính thức
+docs/final/FINAL_REPORT_CONTEXT.md,UPDATE,Tài liệu cuối kỳ chính thức/phân loại source hoặc module type tách từ fixture; file mới theo yêu cầu,tạo mới chính thức
+docs/final/FINAL_RUBRIC_MAPPING.md,UPDATE,Tài liệu cuối kỳ chính thức/phân loại source hoặc module type tách từ fixture; file mới theo yêu cầu,tạo mới chính thức
+docs/final/FINAL_SMART_CONTRACT.md,UPDATE,Tài liệu cuối kỳ chính thức/phân loại source hoặc module type tách từ fixture; file mới theo yêu cầu,tạo mới chính thức
+docs/final/FINAL_SYSTEM_OVERVIEW.md,UPDATE,Tài liệu cuối kỳ chính thức/phân loại source hoặc module type tách từ fixture; file mới theo yêu cầu,tạo mới chính thức
+docs/final/REPOSITORY_INVENTORY.csv,UPDATE,Tài liệu cuối kỳ chính thức/phân loại source hoặc module type tách từ fixture; file mới theo yêu cầu,tạo mới chính thức
+frontend/src/features/public/types.ts,UPDATE,Tài liệu cuối kỳ chính thức/phân loại source hoặc module type tách từ fixture; file mới theo yêu cầu,tạo mới chính thức
+docs/bao-cao.md,KEEP,File untracked của người dùng đã có trước audit; ngoài phạm vi sửa/xóa,"giữ nguyên, không stage"

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { config } from '../../config/env'
-import type { DemoBatch } from '../public/mocks/traceDetailFixtures'
+import type { DemoBatch } from '../public/types'
 import { TraceDocumentsPanel, TraceJourneyPanel, TraceNFTPanel, TraceTemperaturePanel, TraceTechnicalPanel } from '../public/components/TracePanels'
 import { TraceQRCode } from '../public/components/TraceQRCode'
 import { inspectPublicChain, type PublicReadStatus } from '../public/services/publicChainReader'

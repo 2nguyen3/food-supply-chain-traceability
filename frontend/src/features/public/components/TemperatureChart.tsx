@@ -9,7 +9,7 @@ import {
   XAxis,
   YAxis,
 } from 'recharts'
-import type { DemoBatch, DemoReading } from '../mocks/traceDetailFixtures'
+import type { DemoBatch, DemoReading } from '../types'
 
 const FOREST = '#2d6a4f'
 const DANGER = '#b42318'

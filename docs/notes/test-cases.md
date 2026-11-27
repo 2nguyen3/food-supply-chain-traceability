@@ -1,3 +1,5 @@
+> HISTORICAL / REFERENCE — giữ đặc tả hoặc kết quả tại thời điểm viết. Khi mô tả phiên bản cuối, ưu tiên source và [FINAL_DEPLOYMENT_AND_TESTING.md](../final/FINAL_DEPLOYMENT_AND_TESTING.md). Các nhãn “đề xuất”, số tests và kết luận “chưa deploy” bên dưới không tự phản ánh hiện trạng.
+
 # Ca kiểm thử
 
 Nguồn: KeHoach mục 26, 27, 28. Mã C01–C18 và I01–I11 giữ đúng KeHoach (đủ 29 ca). Mã **X01–X08** là ca bổ sung ⟨đề xuất⟩ để phủ các quy tắc BR mà C/I chưa kiểm hết (BR05, BR06, BR07, tuyến bàn giao, quyền Admin).

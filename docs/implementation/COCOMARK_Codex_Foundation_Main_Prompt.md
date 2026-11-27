@@ -1,3 +1,5 @@
+> HISTORICAL — kế hoạch/nhật ký tại thời điểm viết; không tự động phản ánh hiện trạng. Nguồn cuối kỳ: [FINAL_REPORT_CONTEXT](../final/FINAL_REPORT_CONTEXT.md). Giữ nội dung gốc để đối chiếu tiến trình.
+
 # COCOMARK — CODEX TASK 01: FRONTEND FOUNDATION ON MAIN
 
 You are the Frontend Lead for COCOMARK, an Ethereum Sepolia food traceability DApp. Implement ONLY the shared frontend foundation in the existing monorepo. Later, three developers will implement the business pages in parallel.

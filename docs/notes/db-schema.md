@@ -1,3 +1,5 @@
+> HISTORICAL / REFERENCE — giữ đặc tả hoặc kết quả tại thời điểm viết. Khi mô tả phiên bản cuối, ưu tiên source và [FINAL_DATA_AND_SECURITY.md](../final/FINAL_DATA_AND_SECURITY.md). Các nhãn “đề xuất”, số tests và kết luận “chưa deploy” bên dưới không tự phản ánh hiện trạng.
+
 # Schema PostgreSQL
 
 Nguồn: KeHoach mục 4.2, 15.1, 18, 19. Sơ đồ: `docs/diagrams/04-data-model.drawio` (page ERD PostgreSQL).

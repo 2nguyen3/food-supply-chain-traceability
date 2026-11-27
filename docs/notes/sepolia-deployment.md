@@ -1,3 +1,5 @@
+> HISTORICAL / REFERENCE — giữ đặc tả hoặc kết quả tại thời điểm viết. Khi mô tả phiên bản cuối, ưu tiên source và [FINAL_DEPLOYMENT_AND_TESTING.md](../final/FINAL_DEPLOYMENT_AND_TESTING.md). Các nhãn “đề xuất”, số tests và kết luận “chưa deploy” bên dưới không tự phản ánh hiện trạng.
+
 # Bước 08 — triển khai Ethereum Sepolia
 
 Chuẩn bị ngày 25/11/2026; cập nhật 26/11/2026: đã deploy thật và cấp đủ role/farmId trên Sepolia. Manifest đã xác minh tại `docs/deployments/sepolia.json`; journal Ignition tại `contracts/ignition/deployments/chain-11155111/`. Tiến độ 10 công việc và phần cần Nini thực hiện: `docs/deployments/STEP08-PROGRESS.md`. Hosting HTTPS, dữ liệu demo testnet và kiểm thử bản triển khai chưa hoàn tất; không coi deploy contract là hoàn thành toàn bộ bước 08.

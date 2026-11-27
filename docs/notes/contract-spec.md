@@ -1,3 +1,5 @@
+> HISTORICAL / REFERENCE — giữ đặc tả hoặc kết quả tại thời điểm viết. Khi mô tả phiên bản cuối, ưu tiên source và [FINAL_SMART_CONTRACT.md](../final/FINAL_SMART_CONTRACT.md). Các nhãn “đề xuất”, số tests và kết luận “chưa deploy” bên dưới không tự phản ánh hiện trạng.
+
 # Đặc tả contract `FoodTraceability`
 
 Nguồn: KeHoach mục 5, 7–11, 16. Sơ đồ: `docs/diagrams/02-nghiep-vu.drawio` (Vòng đời lô hàng), `03-sequence.drawio` (Bàn giao, Tạo lô, Sự cố và thu hồi, IoT), `04-data-model.drawio` (Cấu trúc contract).

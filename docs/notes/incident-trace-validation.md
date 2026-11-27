@@ -1,3 +1,5 @@
+> HISTORICAL / REFERENCE — giữ đặc tả hoặc kết quả tại thời điểm viết. Khi mô tả phiên bản cuối, ưu tiên source và [FINAL_DEPLOYMENT_AND_TESTING.md](../final/FINAL_DEPLOYMENT_AND_TESTING.md). Các nhãn “đề xuất”, số tests và kết luận “chưa deploy” bên dưới không tự phản ánh hiện trạng.
+
 # Bước 07 — kiểm chứng truy ngược và thu hồi
 
 Ngày kiểm tra: 25/11/2026. Nhánh: `nguyen`. Chưa nghiệm thu browser/MetaMask hoặc Sepolia.

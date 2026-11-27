@@ -188,7 +188,10 @@ flowchart TD
     API["FastAPI Backend (Render)"]
     DB[("PostgreSQL / Neon")]
     IPFS[("Pinata / IPFS")]
-    RPC["Alchemy / Sepolia RPC"]
+    READRPC["RPC đọc Frontend: VITE_PUBLIC_RPC_URL"]
+    WALLET_RPC["RPC do MetaMask cấu hình"]
+    BACKEND_RPC["RPC_URL của Backend"]
+    IOT_RPC["RPC_URL của IoT"]
     ETH["Ethereum Sepolia / Smart Contract ERC-721"]
     IOT["IoT Simulator (Python / Web3.py)"]
 
@@ -196,20 +199,25 @@ flowchart TD
     C --> FE
 
     FE -->|"Ký giao dịch"| MM
-    MM --> RPC
+    MM --> WALLET_RPC
+    WALLET_RPC --> ETH
 
-    FE -->|"Đọc blockchain"| RPC
-    RPC <--> ETH
+    FE -->|"Đọc blockchain"| READRPC
+    READRPC --> ETH
 
-    IOT -->|"Ghi nhiệt độ"| RPC
+    IOT -->|"Ghi nhiệt độ"| IOT_RPC
+    IOT_RPC --> ETH
 
     FE -->|"Xác thực / tài liệu"| API
     API -->|"Lưu phiên / ACL"| DB
     API -->|"Upload / Retrieve"| IPFS
-    API -->|"Đọc trạng thái"| RPC
+    API -->|"Đọc trạng thái"| BACKEND_RPC
+    BACKEND_RPC --> ETH
 
     FE -->|"Đọc hồ sơ công khai"| IPFS
 ```
+
+Cấu hình Production được chủ dự án trực tiếp xác nhận ngày 07/12/2026: Frontend đọc qua gateway `/api/rpc` trên hostname `cocomark.vercel.app`, upstream SolidRPC có hostname `rpc.solidrpc.io`; Backend Render cũng dùng SolidRPC trên Ethereum Sepolia, chainId `11155111`. IoT/Hardhat local chưa xác định provider vì checkout này không có env thật; MetaMask quản lý RPC gửi transaction độc lập. Đây là xác nhận cấu hình hiện tại, không suy ngược provider đã dùng lúc deploy contract.
 
 ### Phân chia dữ liệu
 
@@ -232,7 +240,7 @@ PostgreSQL hỗ trợ các chức năng backend và quản lý tài liệu riên
 | Smart Contract   | Solidity, OpenZeppelin  | ERC-721, phân quyền và nghiệp vụ           |
 | Development      | Hardhat                 | Biên dịch, kiểm thử và triển khai hợp đồng |
 | Blockchain       | Ethereum Sepolia        | Mạng thử nghiệm                            |
-| RPC              | Alchemy                 | Kết nối Blockchain                         |
+| RPC Production | SolidRPC | Frontend qua Vercel gateway; Backend Render qua `rpc.solidrpc.io`, Sepolia 11155111; chủ dự án xác nhận 07/12/2026 |
 | Backend          | Python, FastAPI         | API, xác thực và xử lý tài liệu            |
 | Database         | PostgreSQL / Neon       | Lưu dữ liệu vận hành và ACL                |
 | Storage          | Pinata / IPFS           | Lưu trữ hồ sơ ngoài chuỗi                  |
@@ -687,3 +695,38 @@ Blockchain cung cấp khả năng đối chiếu dữ liệu đã ghi nhận nh�
 
 **CocoMark – Blockchain-Based Food Traceability System**
 _Academic Project | IS355 – Blockchain Technology_
+
+## Nguồn kỹ thuật cho báo cáo cuối kỳ
+
+Bộ tài liệu [docs/final/FINAL_REPORT_CONTEXT.md](docs/final/FINAL_REPORT_CONTEXT.md) tổng hợp hiện thực từ source, deployment manifest, kiểm thử mới và các thông tin chưa xác minh. Kế hoạch, prototype Figma và nhật ký cũ vẫn được giữ làm minh chứng lịch sử.
+
+`frontend/api/rpc.js` là gateway đọc SolidRPC trên Vercel; `SOLIDRPC_RPC_URL` là Secret Production do chủ dự án xác nhận đã cấu hình. `VITE_PUBLIC_RPC_URL` trỏ gateway cùng hostname `cocomark.vercel.app`, đường `/api/rpc`. Backend Render dùng `RPC_URL` với hostname `rpc.solidrpc.io`. IoT dùng `RPC_URL` cục bộ; Hardhat Sepolia dùng `SEPOLIA_RPC_URL`, hiện chưa có env thật tại checkout để xác định provider. MetaMask dùng RPC do ví quản lý. Alchemy không còn thuộc danh sách dịch vụ Production Frontend/Backend hiện tại; env mẫu và tài liệu cũ nhắc Alchemy được giữ làm tham chiếu/lịch sử. Không đưa credential RPC vào biến public hoặc báo cáo.
+
+### Kiểm thử Backend đã hoàn tất trước khi chốt
+
+Ngày 07/12/2026, toàn bộ `python -m pytest backend` (không lọc `-k`) trên PostgreSQL 16.16 local riêng đạt **104 passed, 0 failed, 0 skipped, 25 subtests passed**, có 2 dependency warnings. Bộ này dùng fake chain/IPFS và không truy cập Neon production hay gửi transaction Sepolia. Kết quả 59 offline tests trước đó là subset của vòng cleanup, không phải toàn bộ kết quả Backend hiện tại. Quy trình, giới hạn và kết quả chi tiết: [FINAL_DEPLOYMENT_AND_TESTING](docs/final/FINAL_DEPLOYMENT_AND_TESTING.md).
+
+### Dấu vết RPC IoT trong lịch sử phát triển
+
+Kiểm tra read-only ngày 07/12/2026 tìm được cấu hình PublicNode, hostname `ethereum-sepolia-rpc.publicnode.com`, trước các lệnh simulator yêu cầu 5 readings. Snapshot history lưu cấu hình ngày 29/11/2026 và các lệnh không dry-run ngày 30/11/2026; đây là thời điểm lưu file, không phải thời gian giao dịch. PublicNode là provider có dấu vết lịch sử phù hợp nhất, nhưng chưa đủ bằng chứng gắn chắc chắn với cả 5 giao dịch thành công. Không mặc định IoT dùng SolidRPC theo Frontend/Backend. Xem [nguồn và giới hạn xác minh](docs/final/FINAL_ARCHITECTURE.md).
+
+## Phiên bản tài liệu đã chốt
+
+Chủ dự án duyệt ngày **07/12/2026**, kết thúc Final Repository Cleanup & Documentation Audit.
+
+- Frontend Production: SolidRPC thông qua Vercel RPC Gateway.
+- Backend Production: SolidRPC trên Render.
+- IoT Simulator: Python, Web3.py và CSV gồm 5 mức nhiệt độ giả lập. PublicNode được xác nhận trong lịch sử cấu hình RPC; chưa đủ bằng chứng xác nhận provider của từng giao dịch.
+- Hardhat: phát triển, biên dịch, kiểm thử Blockchain local và hỗ trợ triển khai Smart Contract lên Sepolia.
+- MetaMask: Chrome Extension quản lý ví, ký giao dịch và sử dụng RPC độc lập.
+- Alchemy không còn được liệt kê là dịch vụ Production hiện tại của Frontend/Backend. Giữ tài liệu lịch sử, không tiếp tục truy tìm RPC lịch sử.
+
+| Bộ kiểm thử | Kết quả đã đạt |
+| --- | --- |
+| Smart Contract | 95 passed |
+| Frontend | 20 passed |
+| Integration | 7 passed |
+| Backend | 104 passed và 25 subtests passed |
+| IoT | 9 passed |
+
+Các kết quả được giữ từ những lượt kiểm thử đã ghi nhận, không chạy lại trong lượt chốt tài liệu. [FINAL_REPORT_CONTEXT.md](docs/final/FINAL_REPORT_CONTEXT.md) là nguồn trung tâm đã sẵn sàng cho việc viết báo cáo cuối kỳ; chi tiết môi trường, giới hạn và kết quả kiểm thử nằm trong các tài liệu được liên kết. Chưa có commit/release mới tự động từ quá trình audit.

@@ -1,3 +1,7 @@
+# Ghi chép môi trường phát triển lịch sử
+
+> HISTORICAL — nội dung bên dưới ghi lại quá trình cài đặt ban đầu, không phải checklist hiện trạng cuối cùng. Các mục “Chưa làm”, số test cũ, provider Alchemy và nhận xét “chưa deploy” không áp dụng để kết luận trạng thái hôm nay. Cấu hình hiện hành và kiểm thử mới: [FINAL_DEPLOYMENT_AND_TESTING](final/FINAL_DEPLOYMENT_AND_TESTING.md). Giữ nguyên ghi chép cũ làm minh chứng; không chạy lệnh xóa volume hay seed từ đây trên môi trường triển khai.
+
 # Môi trường phát triển
 
 Cập nhật 22/10/2026 · Máy: Windows 11 Home · Chạy trong PowerShell, từ thư mục gốc repo. File này chỉ ở máy cá nhân (không push).

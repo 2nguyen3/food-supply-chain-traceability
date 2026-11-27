@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import type { DemoBatch } from '../mocks/traceDetailFixtures'
+import type { DemoBatch } from '../types'
 import { TraceBatchSummary } from './TraceBatchSummary'
 import { TraceIcon } from './TraceIcon'
 import {

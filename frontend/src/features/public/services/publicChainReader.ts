@@ -23,7 +23,7 @@ import type {
   DemoOwnership,
   DemoReading,
   DemoRecall,
-} from '../mocks/traceDetailFixtures'
+} from '../types'
 
 export interface ProductionTraceIdentity {
   chainId: string

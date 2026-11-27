@@ -1,3 +1,5 @@
+> HISTORICAL / REFERENCE — giữ đặc tả hoặc kết quả tại thời điểm viết. Khi mô tả phiên bản cuối, ưu tiên source và [FINAL_BUSINESS_FLOWS.md](../final/FINAL_BUSINESS_FLOWS.md). Các nhãn “đề xuất”, số tests và kết luận “chưa deploy” bên dưới không tự phản ánh hiện trạng.
+
 # API backend
 
 Nguồn: KeHoach mục 15.2, 18, 19. Sơ đồ: `docs/diagrams/03-sequence.drawio` (page Đăng nhập bằng chữ ký ví, Tạo lô).

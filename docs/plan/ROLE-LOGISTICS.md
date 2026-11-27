@@ -1,3 +1,5 @@
+> HISTORICAL — kế hoạch/nhật ký tại thời điểm viết; không tự động phản ánh hiện trạng. Nguồn cuối kỳ: [FINAL_REPORT_CONTEXT](../final/FINAL_REPORT_CONTEXT.md). Giữ nội dung gốc để đối chiếu tiến trình.
+
 # ROLE-LOGISTICS — việc cần làm cho vai trò Logistics
 
 Mã việc và ô tick nằm ở `CODE.md`; file này chỉ chỉ ra việc gì thuộc Logistics và làm theo cách nào. Làm theo mẫu **Farmer** đã chạy thật.

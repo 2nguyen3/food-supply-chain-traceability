@@ -1,3 +1,5 @@
+> HISTORICAL — kế hoạch/nhật ký tại thời điểm viết; không tự động phản ánh hiện trạng. Nguồn cuối kỳ: [FINAL_REPORT_CONTEXT](../final/FINAL_REPORT_CONTEXT.md). Giữ nội dung gốc để đối chiếu tiến trình.
+
 # Rà soát hoàn thiện COCOMARK — Bước 01
 
 Ngày: 24/11/2026. Nhánh kiểm tra: `nguyen`.

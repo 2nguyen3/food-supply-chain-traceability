@@ -1,6 +1,6 @@
 import { lazy, Suspense } from 'react'
 import { DataTable, EmptyState, LoadingState } from '../../../components/ui'
-import type { DemoBatch, DemoEvent, DemoOwnership, DemoReading } from '../mocks/traceDetailFixtures'
+import type { DemoBatch, DemoEvent, DemoOwnership, DemoReading } from '../types'
 import { ExplorerLink } from './ExplorerLink'
 import { TraceIcon, type TraceIconName } from './TraceIcon'
 import { TraceQRCode } from './TraceQRCode'

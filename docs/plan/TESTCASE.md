@@ -1,3 +1,5 @@
+> HISTORICAL — kế hoạch/nhật ký tại thời điểm viết; không tự động phản ánh hiện trạng. Nguồn cuối kỳ: [FINAL_REPORT_CONTEXT](../final/FINAL_REPORT_CONTEXT.md). Giữ nội dung gốc để đối chiếu tiến trình.
+
 # Kiểm thử thủ công theo vai trò
 
 Phần 1: Farmer. Phần 2: Logistics. Phần 3: Retailer. Phần 4: Admin.

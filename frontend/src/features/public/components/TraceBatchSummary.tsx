@@ -1,5 +1,5 @@
 import type { Lifecycle } from '../../../domain/types'
-import type { DemoBatch } from '../mocks/traceDetailFixtures'
+import type { DemoBatch } from '../types'
 import { TraceIcon } from './TraceIcon'
 
 const STEPS: { key: Lifecycle; label: string }[] = [

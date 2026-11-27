@@ -1,3 +1,5 @@
+> HISTORICAL — kế hoạch/nhật ký tại thời điểm viết; không tự động phản ánh hiện trạng. Nguồn cuối kỳ: [FINAL_REPORT_CONTEXT](../final/FINAL_REPORT_CONTEXT.md). Giữ nội dung gốc để đối chiếu tiến trình.
+
 # CODE.md — Việc code Food Traceability
 
 Danh sách việc code duy nhất của dự án, **giữ nguyên mã việc P/OP**. Chỉ gồm việc code, cấu hình và chạy thật. Không gồm: GĐ01; việc thiết kế và tài liệu của GĐ02 (P02-01 đến 04, 08, 09, 12, 17, 18, 20); GĐ08 (báo cáo, slide, video, demo); P03-01; P06-01 (gộp vào P07-02); P07-07; P07-08. Trạng thái tick cập nhật 08/11/2026 theo phần đã chạy thật (Farmer, đăng nhập ví, trang trace công khai).

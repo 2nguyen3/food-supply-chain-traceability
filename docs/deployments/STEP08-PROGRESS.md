@@ -1,3 +1,5 @@
+> HISTORICAL — kế hoạch/nhật ký tại thời điểm viết; không tự động phản ánh hiện trạng. Nguồn cuối kỳ: [FINAL_REPORT_CONTEXT](../final/FINAL_REPORT_CONTEXT.md). Giữ nội dung gốc để đối chiếu tiến trình.
+
 # Tiến độ bước 08
 
 Cập nhật 26/11/2026. Chỉ nhánh nguyen. Không commit/push/merge/reset. Ngân sách hosting **0 đồng, không thẻ, không trial cần thanh toán**. Không thay dữ liệu local, không tự tick CODE.md. Cần đọc manifest/journal và receipt trước khi tiếp tục, không deploy lại chỉ vì hội thoại bị gián đoạn.

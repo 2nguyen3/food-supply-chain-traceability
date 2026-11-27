@@ -6,7 +6,7 @@ import type { Lifecycle } from '../../../domain/types'
 import { TraceJourneyPanel, TraceNFTPanel, TraceTemperaturePanel } from '../../public/components/TracePanels'
 import { TraceQRCode } from '../../public/components/TraceQRCode'
 import { TraceIcon } from '../../public/components/TraceIcon'
-import type { DemoBatch } from '../../public/mocks/traceDetailFixtures'
+import type { DemoBatch } from '../../public/types'
 import {
   inspectPublicChain,
   parseProductionTraceParams,

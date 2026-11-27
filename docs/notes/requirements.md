@@ -1,3 +1,5 @@
+> HISTORICAL / REFERENCE — giữ đặc tả hoặc kết quả tại thời điểm viết. Khi mô tả phiên bản cuối, ưu tiên source và [FINAL_SYSTEM_OVERVIEW.md](../final/FINAL_SYSTEM_OVERVIEW.md). Các nhãn “đề xuất”, số tests và kết luận “chưa deploy” bên dưới không tự phản ánh hiện trạng.
+
 # Yêu cầu
 
 Tóm tắt từ KeHoach mục 1, 5, 6. Khi lệch nhau, KeHoach là chuẩn.
